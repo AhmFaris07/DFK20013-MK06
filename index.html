@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DFK20013-MK06</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <div class="container py-4">
+    <h2 class="mb-4 text-center">Sistem Rekod Kehadiran Pelajar</h2>
+    <div class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h5 class="card-title mb-3">Carian Rekod</h5>
+        <form class="row g-3 align-items-end">
+          
+          <div class="col-12 col-md-5">
+            <label for="carianPelajar" class="form-label">Nama atau No. Matrik</label>
+            <div class="input-group">
+              <span class="input-group-text">🔍</span>
+              <input type="text" class="form-control" id="carianPelajar" placeholder="Contoh: 18DDT23F1001">
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <label for="pilihKelas" class="form-label">Kelas</label>
+            <select id="pilihKelas" class="form-select">
+              <option selected>Semua Kelas</option>
+              <option value="DIT2F">DIT2F</option>
+              <option value="DIT2A">DIT2A</option>
+              <option value="DIT2B">DIT2B</option>
+            </select>
+          </div>
+
+          <div class="col-12 col-md-3">
+            <button type="submit" class="btn btn-primary w-100 w-md-auto">
+              Cari Rekod
+            </button>
+          </div>
+
+        </form>
+      </div>
+    </div>
+
+    <div class="card shadow-sm">
+      <div class="card-body">
+        <h5 class="card-title mb-3">Senarai Kehadiran Kuliah</h5>
+        
+        <div class="table-responsive">
+          <table class="table table-bordered table-striped table-hover align-middle mb-0">
+            <thead class="table-dark">
+              <tr>
+                <th>Bil</th>
+                <th>No. Matrik</th>
+                <th>Nama Penuh Pelajar</th>
+                <th>Kelas</th>
+                <th>Kursus</th>
+                <th>Tarikh</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>18DIT26F1184</td>
+                <td>Ahmad Faris bin Abd Razak</td>
+                <td>DIT2F</td>
+                <td>DFK20013</td>
+                <td>31/12/2026</td>
+                <td><span class="badge bg-success">Hadir</span></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>18DIT26F1187</td>
+                <td>HAZIRUL BIN HISHAM</td>
+                <td>DIT2F</td>
+                <td>DFK20013</td>
+                <td>31/12/2026</td>
+                <td><span class="badge bg-success">Hadir</span></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>18DIT26F1989</td>
+                <td>KHAIRUL AMMAR ZICHERY BIN KHAIRUL NIZAM</td>
+                <td>DIT2F</td>
+                <td>DFK20013</td>
+                <td>31/12/2026</td>
+                <td><span class="badge bg-danger">Tidak Hadir</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
